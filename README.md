@@ -178,6 +178,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Twitter Algorithm Optimizer](./twitter-algorithm-optimizer/) - Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit tweets to improve engagement and visibility.
 
 ### Creative & Media
+- [gikyapi-skills](https://github.com/GikyAPI/gikyapi-skills) - 26 multimodal generative media Agent Skills (`SKILL.md`) for generating AI videos (Wan 3.0, MiniMax H3, Kling 4.0, Seedance 2.5, Veo 3.1), images (Nano Banana 3, Seedream 5 Pro), music (Suno V5), voiceovers & 3D (`.GLB`) via Giky API MCP/CLI with live cost quotes and explicit missing-API-key error handling. *By [@GikyAPI](https://github.com/GikyAPI)*
 
 - [anydesign](https://github.com/uxKero/anydesign) - Analyzes any image, URL, or Figma file and generates a structured `design.md` with the full design system, component inventory, and reconstruction notes — portable to v0, Lovable, Cursor or any AI builder. *By [@uxKero](https://github.com/uxKero)*
 - [Canvas Design](./canvas-design/) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, designs, and static pieces.
